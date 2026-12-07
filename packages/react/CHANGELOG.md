@@ -1,5 +1,25 @@
 # capacitor-native-navigation-react
 
+## 7.0.0
+
+### Major Changes
+
+- df81a16: Require Capacitor 6, and install the iOS plugin with Swift Package Manager instead of CocoaPods
+
+  The iOS plugin now ships a `Package.swift` and no podspec. Apps must use Swift
+  Package Manager. In apps that still use CocoaPods, `pod install` fails because
+  the plugin has no podspec.
+
+  The plugin now registers through `CAPBridgedPlugin` in Swift, which requires
+  Capacitor 6 or later. The `@capacitor/core` peer dependency is now `>=6` in all
+  packages.
+
+### Patch Changes
+
+- 9aa39d5: Accept React 19 and React Router 7 as peer dependencies, alongside React 18 and React Router 6. The packages are already built and run against them in the example app, but the peer ranges only allowed React 18 and React Router 6, so `npm install` into a React 19 app failed with `ERESOLVE`.
+- Updated dependencies [df81a16]
+  - capacitor-native-navigation@0.14.0
+
 ## 6.4.3
 
 ### Patch Changes

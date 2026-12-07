@@ -1,5 +1,15 @@
 # capacitor-app
 
+## 2.6.5
+
+### Patch Changes
+
+- Updated dependencies [df81a16]
+- Updated dependencies [9aa39d5]
+  - capacitor-native-navigation-react-router@9.0.0
+  - capacitor-native-navigation-react@7.0.0
+  - capacitor-native-navigation@0.14.0
+
 ## 2.6.4
 
 ### Patch Changes
